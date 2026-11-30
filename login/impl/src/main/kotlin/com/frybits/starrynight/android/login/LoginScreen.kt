@@ -142,8 +142,8 @@ private fun LoginScreenImpl(
                             prefix = { Text("@") },
                             state = textState,
                             label = { Text("Username") },
-                            labelPosition = TextFieldLabelPosition.Attached(
-                                alwaysMinimize = true
+                            labelPosition = TextFieldLabelPosition.Cutout(
+                                isAlwaysMinimized = true
                             ),
                             lineLimits = TextFieldLineLimits.SingleLine,
                             enabled = !inProgress
